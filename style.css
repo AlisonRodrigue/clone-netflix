@@ -1,0 +1,334 @@
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: black;
+    gap: 0;
+}
+
+header {
+    background: linear-gradient(rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)), url(images/NetlfixHome-min.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 80vh;
+    min-height: 80vh;
+    display: flex;
+    padding: 20px 50px;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box;
+    position: relative;
+    align-items: center;
+}
+#topHeader{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 25px 50px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    z-index: 10;
+}
+#idioma{
+    background: transparent;
+    border: none;
+    border-radius: 4px;
+    color :white;
+    outline: none;
+    cursor: pointer;
+}
+#idioma option {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+}
+.idioma-wrapper {
+    width:100px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 1px solid #ffffff66;
+    border-radius: 4px;
+    padding: 2px 8px;
+}
+.icone-traducao {
+    color: white;
+    font-size: 18px !important; /* Ajusta o tamanho do ícone */
+    margin-right: 5px;
+}
+
+.lenguage {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+#enter{
+    width:60px;
+    height: 30px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+.info {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.h2Header {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+#idEmail {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+#email-usuario {
+    flex: 1 1 300px;
+    border-radius: 5px;
+    background-color: rgba(48, 47, 47, 0.692);
+    border: 1px solid rgb(134, 132, 132);
+    padding: 10px 10px;
+    padding-left: 20px;
+    font-size: medium;
+    font-weight: bold;
+    color: white;
+}
+
+#btnVamos {
+    flex: 1 1 150px;
+    padding: 10px 20px;
+    background-color: #e50914;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+
+}
+
+#btnVamos:hover {
+    background-color: #b20710;
+}
+
+.sb {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    line-height: 1.4;
+    margin: 0;
+    max-width: 90%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#sbPreco {
+    font-size: larger;
+    font-weight: bold;
+
+}
+
+#sbSubText {
+    font-weight: bold;
+    font-size: medium;
+}
+
+.saibaMais {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#btn_SB {
+    border-radius: 5px;
+    color: white;
+    font-size: medium;
+    font-weight: bold;
+
+    background-color: rgba(128, 128, 128, 0.432);
+    border: none;
+    width: 120px;
+    height: 40px;
+    cursor: pointer;
+}
+#btn_SB:hover{
+    background-color: rgba(128, 128, 128, 0.623);
+}
+
+.anuncio {
+    border-radius: 20px;
+    background: linear-gradient(90deg, #50139149 0%, #4c0ef85d 100%);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    ;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-grow: 1;
+    padding: 16px 24px;
+}
+
+@media (max-width: 600px) {
+    .anuncio {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
+
+main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: rgb(0, 0, 0);
+    padding: 40px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box;
+}
+.section{
+    display: grid;
+    gap: 20px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+@media (min-width: 1025px){
+    .section{
+        grid-template-columns: repeat(4,1fr);
+    }
+}
+@media (max-width: 1024px) and (min-width: 601px){
+    .section{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media (max-width:600px){
+    .section{
+        grid-template-columns: 1fr;
+    }
+}
+.section section{
+    background: linear-gradient(90deg, #88166f49 0%, #4c0ef85d 100%); 
+    padding: 25px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    color: white;
+    min-height: 350px;
+}
+.section h2{
+    font-size: 1.5rem;
+    margin-bottom:15px;
+}
+.section p{
+    font-size: 0.95rem;
+    color:#b3b3b3;
+    line-height: 1.5;
+}
+.section img{
+    align-self: flex-end;
+    margin-top: 20px;
+    width: 50px;
+    opacity: 0.8;
+}
+.btn-Duvidas{
+    width: 100%;
+    background: linear-gradient(145deg, #0f0f0f, #1a1a1a);
+    border: none;
+    color: white;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin: 10px;
+}
+.btn-Duvidas:hover{
+    background: linear-gradient(145deg, #0f0f0f88, #1a1a1a);
+}
+.QuerAssistir{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.btn-VamosLa{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.emailVamos{
+    background-color: rgba(48, 47, 47, 0.692);
+    width: 80%;
+    border: none;
+    padding: 15px 20px;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+a:link{
+    color: gray;
+}
+a:active{
+    color: red;
+}
+a:visited{
+    color: gray;
+}
+.duvidasFooter{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+footer p{
+    color: rgb(146, 142, 142);
+}
+.links{
+    margin: 5px;
+}
+h1 {
+    color: white;
+}
+
+.nameLogo {
+    color: red;
+    font-size: 56px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+h2 {
+    color: white;
+}
+
+p {
+    color: white;
+}
